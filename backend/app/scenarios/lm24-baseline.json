@@ -1,0 +1,10 @@
+{
+  "id": "lm24-baseline",
+  "name": "Le Mans 2024 - clean race (#6 Porsche 963)",
+  "description": "Replay of the real race for the #6 Porsche Penske 963 with healthy sensors. Use it to learn what 'normal' looks like.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 0,
+  "faults": []
+}

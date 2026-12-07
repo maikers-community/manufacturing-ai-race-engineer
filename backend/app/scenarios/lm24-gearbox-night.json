@@ -1,0 +1,16 @@
+{
+  "id": "lm24-gearbox-night",
+  "name": "Gearbox bearing wear overnight",
+  "description": "Gearbox bearing starts to wear at 13h. It fails 5 hours later unless managed.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 45900.0,
+  "faults": [
+    {
+      "type": "gearbox_bearing",
+      "onset_s": 46800,
+      "time_to_failure_s": 18000
+    }
+  ]
+}

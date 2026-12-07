@@ -1,0 +1,16 @@
+{
+  "id": "lm24-brake-fr-late",
+  "name": "Front-right brake degradation (final hours)",
+  "description": "Front-right disc/pad degradation from 19h. Fails after 3h.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 67500.0,
+  "faults": [
+    {
+      "type": "brake_disc_fr",
+      "onset_s": 68400,
+      "time_to_failure_s": 10800
+    }
+  ]
+}

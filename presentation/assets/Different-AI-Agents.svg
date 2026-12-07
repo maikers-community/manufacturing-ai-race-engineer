@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380">
+  <defs>
+    <linearGradient id="agentHead" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe033" />
+      <stop offset="100%" stop-color="#d4a300" />
+    </linearGradient>
+    <linearGradient id="fusionGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="380" fill="#12161f" />
+
+  
+  <g transform="translate(55, 34)">
+    <rect width="200" height="156" rx="10" fill="#191f2c" stroke="#38bdf8" stroke-width="2" />
+    
+    <rect x="86" y="14" width="28" height="7" rx="2" fill="url(#agentHead)" />
+    <rect x="74" y="21" width="52" height="44" rx="12" fill="url(#agentHead)" stroke="#947400" stroke-width="1.5" />
+    <rect x="74" y="34" width="52" height="14" rx="3" fill="#0284c7" />
+    <line x1="82" y1="41" x2="118" y2="41" stroke="#bae6fd" stroke-width="2" stroke-dasharray="4 3" />
+
+    <text x="100" y="86" font-family="monospace" font-size="13" font-weight="bold" fill="#38bdf8" text-anchor="middle">TELEMETRY AGENT</text>
+    <rect x="16" y="98" width="168" height="44" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <text x="100" y="117" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">"Coolant +9°C drift</text>
+    <text x="100" y="133" font-family="monospace" font-size="11" fill="#7dd3fc" text-anchor="middle">over last 6 laps"</text>
+  </g>
+
+  
+  <g transform="translate(300, 34)">
+    <rect width="200" height="156" rx="10" fill="#191f2c" stroke="#ef4444" stroke-width="2" />
+    
+    <rect x="86" y="14" width="28" height="7" rx="2" fill="url(#agentHead)" />
+    <rect x="74" y="21" width="52" height="44" rx="12" fill="url(#agentHead)" stroke="#947400" stroke-width="1.5" />
+    <rect x="74" y="34" width="52" height="14" rx="3" fill="#dc2626" />
+    <circle cx="91" cy="41" r="3" fill="#fecaca" />
+    <circle cx="109" cy="41" r="3" fill="#fecaca" />
+
+    <text x="100" y="86" font-family="monospace" font-size="13" font-weight="bold" fill="#fca5a5" text-anchor="middle">RELIABILITY AGENT</text>
+    <rect x="16" y="98" width="168" height="44" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <text x="100" y="117" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">"68% failure risk in</text>
+    <text x="100" y="133" font-family="monospace" font-size="11" fill="#fca5a5" text-anchor="middle">14 laps without flush"</text>
+  </g>
+
+  
+  <g transform="translate(545, 34)">
+    <rect width="200" height="156" rx="10" fill="#191f2c" stroke="#facc15" stroke-width="2" />
+    
+    <rect x="86" y="14" width="28" height="7" rx="2" fill="url(#agentHead)" />
+    <rect x="74" y="21" width="52" height="44" rx="12" fill="url(#agentHead)" stroke="#947400" stroke-width="1.5" />
+    <rect x="74" y="34" width="52" height="14" rx="3" fill="#eab308" />
+    <rect x="82" y="37" width="14" height="8" rx="1" fill="#0f172a" />
+    <rect x="104" y="37" width="14" height="8" rx="1" fill="#0f172a" />
+
+    <text x="100" y="86" font-family="monospace" font-size="13" font-weight="bold" fill="#fde047" text-anchor="middle">STRATEGY AGENT</text>
+    <rect x="16" y="98" width="168" height="44" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1.5" />
+    <text x="100" y="117" font-family="monospace" font-size="11" fill="#e2e8f0" text-anchor="middle">"Safety Car active:</text>
+    <text x="100" y="133" font-family="monospace" font-size="11" fill="#fde047" text-anchor="middle">pit loss drops 52%"</text>
+  </g>
+
+  
+  <g stroke="#4ade80" stroke-width="2.5" stroke-dasharray="6 4" fill="none">
+    <path d="M 155 190 L 155 224 L 330 224 L 330 250" />
+    <path d="M 400 190 L 400 250" />
+    <path d="M 645 190 L 645 224 L 470 224 L 470 250" />
+  </g>
+
+  
+  <g transform="translate(170, 254)">
+    
+    <rect x="36" y="-6" width="18" height="6" rx="1.5" fill="#4ade80" />
+    <rect x="221" y="-6" width="18" height="6" rx="1.5" fill="#4ade80" />
+    <rect x="406" y="-6" width="18" height="6" rx="1.5" fill="#4ade80" />
+
+    <rect width="460" height="88" rx="8" fill="#12241c" stroke="#22c55e" stroke-width="2.5" />
+    <text x="230" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="#4ade80" text-anchor="middle">SYNTHESIZED DECISION: BOX THIS LAP UNDER SC</text>
+    <text x="230" y="50" font-family="monospace" font-size="12" fill="#e2e8f0" text-anchor="middle">Action: Clean radiator intake + swap to Intermediates</text>
+    <text x="230" y="70" font-family="monospace" font-size="11" fill="#86efac" text-anchor="middle">Net Impact: Eliminates DNF risk • Preserves P1 track position</text>
+  </g>
+</svg>

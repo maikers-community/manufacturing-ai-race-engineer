@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" fill="none">
+  <defs>
+    <linearGradient id="body" x1="188" x2="768" y1="104" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#ff5559"/><stop offset=".48" stop-color="#a90e18"/><stop offset="1" stop-color="#44090e"/></linearGradient>
+    <linearGradient id="glass" x1="390" x2="601" y1="115" y2="217" gradientUnits="userSpaceOnUse"><stop stop-color="#8d9ba4" stop-opacity=".8"/><stop offset="1" stop-color="#182026"/></linearGradient>
+    <linearGradient id="glow" x1="175" x2="795" y1="338" y2="338" gradientUnits="userSpaceOnUse"><stop stop-color="#ff343d" stop-opacity="0"/><stop offset=".5" stop-color="#ff343d"/><stop offset="1" stop-color="#ff343d" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="63" y="78" width="847" height="323" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <ellipse cx="492" cy="346" fill="#ff2731" opacity=".26" rx="327" ry="17" filter="url(#shadow)"/>
+  <path d="M142 339h688" stroke="url(#glow)" stroke-width="2"/>
+  <!-- Wheels -->
+  <g fill="#090a0b" stroke="#7c8287" stroke-width="5"><path d="M226 274h108l-14 92H231l-20-32 15-60Z"/><path d="M653 270h100l-1 88-26 13h-60l-20-37 7-64Z"/></g>
+  <g fill="#202428" stroke="#444a4f" stroke-width="2"><path d="M244 291h69l-10 57h-47l-13-19 1-38Z"/><path d="M670 287h65l-2 53-18 12h-38l-14-26 7-39Z"/></g>
+  <g fill="#080909"><circle cx="278" cy="321" r="7"/><circle cx="700" cy="321" r="7"/></g>
+  <!-- Aero and chassis -->
+  <path d="M124 268h113l24-32 101-26 67-54 91-25 94 27 68 48 78 28 45 37-12 21H760l-15-16H656l-15 17H336l-19-17h-88l-14 19h-83l-8-15Z" fill="url(#body)" stroke="#ff777a" stroke-opacity=".7" stroke-width="3"/>
+  <path d="m347 210 31-37 69-49 90-20 62 8-44 78-96 31-105-11-7 0Z" fill="url(#glass)" stroke="#ffc0c1" stroke-opacity=".55" stroke-width="3"/>
+  <path d="m456 127-47 77 103 12 44-88-100-1Z" fill="#182126" fill-opacity=".74" stroke="#ff6d72" stroke-opacity=".5" stroke-width="2"/>
+  <path d="m569 108 41 8 51 39-41 9-67-36 16-20Z" fill="#9da8ae" fill-opacity=".64"/>
+  <path d="m374 170-60 13-38 38 80-8 43-35-25-8Z" fill="#d5dcdf" fill-opacity=".4"/>
+  <!-- Front splitter and rear wing -->
+  <path d="m121 260 121 3-17 13-113 4-24-9 33-11Zm610-55 82-2 35 13-118 6 1-17Z" fill="#202326" stroke="#81868a" stroke-width="2"/>
+  <path d="m780 205 17-44 13 3-9 45m-46-3 5-49 13 1-2 49" stroke="#aab0b3" stroke-width="7"/>
+  <path d="M746 158h91l-4 15h-94l7-15Z" fill="#151718" stroke="#afb3b6" stroke-width="3"/>
+  <!-- Sidepod and liveries -->
+  <path d="m365 234 169-10 116 15-15 35-126-7-126 11-43-15 25-29Z" fill="#1a1c1e" stroke="#e04a4f" stroke-width="2"/>
+  <path d="m411 242 139-8 50 7-58 11-126 5-28-6 23-9Z" fill="#ed1c2a"/>
+  <path d="m161 248 83 2-17 15-73-2 7-15Z" fill="#f1eeee"/>
+  <path d="m218 246 16 1-17 20h-16l17-21Z" fill="#ed1c2a"/>
+  <path d="M134 287h51l9 5-64 4-11-5 15-4Z" fill="#ffecb3"/>
+  <path d="m760 262 56-3 21 9-69 4-8-10Z" fill="#ffe3c3"/>
+  <!-- Number and highlights -->
+  <path d="m494 243 24-2v16l-24 2v-16Zm34-3 22-2v15l-22 2v-15Z" fill="#f3eded"/>
+  <path d="M282 239h81m-159 48 102 2m276-55 125 15" stroke="#ff9295" stroke-opacity=".66" stroke-width="3"/>
+  <path d="m398 193 42-46m170-28-24 52" stroke="#fff" stroke-opacity=".2" stroke-width="3"/>
+  <path d="m111 280 58 1m564-12 85-7" stroke="#ff323b" stroke-width="2"/>
+</svg>

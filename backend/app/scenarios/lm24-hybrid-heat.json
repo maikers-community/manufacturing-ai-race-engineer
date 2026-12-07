@@ -1,0 +1,16 @@
+{
+  "id": "lm24-hybrid-heat",
+  "name": "Hybrid battery overheating",
+  "description": "ERS battery cooling degrades from 9h. The system derates deployment and shuts down after 2h.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 31500.0,
+  "faults": [
+    {
+      "type": "hybrid_battery_overheat",
+      "onset_s": 32400,
+      "time_to_failure_s": 7200
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380">
+  <rect width="800" height="380" fill="#10151e" />
+
+  
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="270" y1="20" x2="270" y2="360" stroke-dasharray="6 6" />
+    <line x1="530" y1="20" x2="530" y2="360" stroke-dasharray="6 6" />
+  </g>
+  <text x="145" y="38" font-family="monospace" font-size="12" font-weight="bold" fill="#64748b" text-anchor="middle">SECTOR 1 • DRY</text>
+  <text x="400" y="38" font-family="monospace" font-size="12" font-weight="bold" fill="#64748b" text-anchor="middle">SECTOR 2 • HIGH SPEED</text>
+  <text x="665" y="38" font-family="monospace" font-size="12" font-weight="bold" fill="#38bdf8" text-anchor="middle">SECTOR 3 • RAIN CELL</text>
+
+  
+  <path d="M 140 275 L 490 275 C 580 275, 650 245, 650 185 C 650 120, 565 100, 485 115 L 365 140 C 310 150, 290 105, 225 105 C 135 105, 95 160, 95 215 C 95 255, 115 275, 140 275 Z" fill="none" stroke="#070a0f" stroke-width="44" stroke-linejoin="round" transform="translate(0, 8)" />
+
+  
+  <path d="M 140 275 L 490 275 C 580 275, 650 245, 650 185 C 650 120, 565 100, 485 115 L 365 140 C 310 150, 290 105, 225 105 C 135 105, 95 160, 95 215 C 95 255, 115 275, 140 275 Z" fill="none" stroke="#f8fafc" stroke-width="38" stroke-linejoin="round" />
+  <path d="M 140 275 L 490 275 C 580 275, 650 245, 650 185 C 650 120, 565 100, 485 115 L 365 140 C 310 150, 290 105, 225 105 C 135 105, 95 160, 95 215 C 95 255, 115 275, 140 275 Z" fill="none" stroke="#dc2626" stroke-width="38" stroke-dasharray="22 22" stroke-linejoin="round" />
+
+  
+  <path d="M 140 275 L 490 275 C 580 275, 650 245, 650 185 C 650 120, 565 100, 485 115 L 365 140 C 310 150, 290 105, 225 105 C 135 105, 95 160, 95 215 C 95 255, 115 275, 140 275 Z" fill="none" stroke="#28303d" stroke-width="28" stroke-linejoin="round" />
+
+  
+  <path d="M 175 275 L 205 312 L 425 312 L 455 275" fill="none" stroke="#1e2430" stroke-width="14" stroke-linejoin="round" />
+  <path d="M 175 275 L 205 312 L 425 312 L 455 275" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="8 6" />
+  <text x="315" y="334" font-family="monospace" font-size="11" font-weight="bold" fill="#facc15" text-anchor="middle">PIT LANE DELTA: 22.4s (11.2s UNDER SC)</text>
+
+  
+  <path d="M 555 258 C 615 242, 650 218, 650 185 C 650 135, 595 108, 535 110" fill="none" stroke="#38bdf8" stroke-width="28" stroke-opacity="0.32" stroke-linecap="round" />
+
+  
+  <g transform="translate(615, 62)">
+    <rect x="28" y="4" width="12" height="5" rx="1" fill="#94a3b8" />
+    <rect x="52" y="4" width="12" height="5" rx="1" fill="#94a3b8" />
+    <rect x="14" y="9" width="64" height="24" rx="5" fill="#cbd5e1" stroke="#64748b" stroke-width="2" />
+    <rect x="6" y="17" width="80" height="18" rx="5" fill="#e2e8f0" />
+    
+    <line x1="24" y1="40" x2="18" y2="54" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="44" y1="40" x2="38" y2="54" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+    <line x1="64" y1="40" x2="58" y2="54" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+
+  
+  <g transform="translate(335, 258)">
+    <rect x="0" y="6" width="44" height="18" rx="4" fill="#ef4444" stroke="#ffffff" stroke-width="2" />
+    <rect x="12" y="2" width="18" height="4" rx="1" fill="#ef4444" />
+    <text x="22" y="19" font-family="Arial Black, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle">#24</text>
+  </g>
+  
+  <rect x="255" y="195" width="195" height="44" rx="5" fill="#181216" stroke="#ef4444" stroke-width="1.5" />
+  <text x="352" y="213" font-family="monospace" font-size="11" font-weight="bold" fill="#fca5a5" text-anchor="middle">#24 • P2 (+1.4s)</text>
+  <text x="352" y="229" font-family="monospace" font-size="10" fill="#e2e8f0" text-anchor="middle">Switch to Intermediates NOW</text>
+
+  
+  <g transform="translate(555, 102)">
+    <rect x="0" y="6" width="44" height="18" rx="4" fill="#0284c7" stroke="#bae6fd" stroke-width="2" />
+    <text x="22" y="19" font-family="Arial Black, sans-serif" font-size="11" fill="#ffffff" text-anchor="middle">#7</text>
+  </g>
+  <rect x="495" y="56" width="145" height="36" rx="5" fill="#0f1d2e" stroke="#38bdf8" stroke-width="1.5" />
+  <text x="567" y="72" font-family="monospace" font-size="10" font-weight="bold" fill="#7dd3fc" text-anchor="middle">#7 • P1 (Slicks)</text>
+  <text x="567" y="85" font-family="monospace" font-size="9" fill="#cbd5e1" text-anchor="middle">Losing 2.8s in S3 rain</text>
+</svg>

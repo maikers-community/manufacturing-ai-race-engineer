@@ -1,0 +1,17 @@
+{
+  "id": "lm24-cooling-leak-sc",
+  "name": "Cooling leak meets a safety car",
+  "description": "A slow coolant leak starts at 5h30. The real safety car comes out at ~6h40. If nothing is done the engine overheats at 7h30. The headline demo: predictive maintenance plus strategy.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 18900,
+  "faults": [
+    {
+      "type": "cooling_leak",
+      "onset_s": 19800.0,
+      "time_to_failure_s": 7200,
+      "label": "Radiator/hose micro-leak"
+    }
+  ]
+}

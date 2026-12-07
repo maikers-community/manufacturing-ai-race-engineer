@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "signals": [
+  "s0",
+  "s1",
+  "s2",
+  "s3"
+ ],
+ "context": [
+  "a"
+ ],
+ "x_mean": [
+  0.0
+ ],
+ "x_std": [
+  1.0
+ ],
+ "coef": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ ],
+ "resid_std": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "corr": [
+  [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "ewma_lambda": 0.35,
+ "watch_threshold": 30,
+ "alert_threshold": 60,
+ "signatures": {
+  "cooling_leak": {
+   "fault": "cooling_leak",
+   "vector": [
+    1.0,
+    2.0,
+    3.0,
+    4.0
+   ],
+   "load_gain": [
+    0.1,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fail_amplitude": 1.0,
+   "shape": 2.0,
+   "shape_range": [
+    1.5,
+    2.5
+   ],
+   "causes_failure": true,
+   "n_runs": 0
+  }
+ },
+ "load_mean": 0.0,
+ "load_std": 1.0,
+ "meta": {
+  "trained_on": "x"
+ }
+}

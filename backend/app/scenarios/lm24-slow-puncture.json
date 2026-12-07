@@ -1,0 +1,16 @@
+{
+  "id": "lm24-slow-puncture",
+  "name": "Slow puncture rear-left",
+  "description": "Rear-left tyre starts losing pressure at 2h10 and is flat after 25 minutes.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 7200,
+  "faults": [
+    {
+      "type": "slow_puncture_rl",
+      "onset_s": 7800,
+      "time_to_failure_s": 1500
+    }
+  ]
+}

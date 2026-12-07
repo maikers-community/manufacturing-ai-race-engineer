@@ -1,0 +1,1 @@
+{"id": "mini-cooling", "name": "Mini cooling leak", "start_at_s": 1000, "dataset_id": "wec-2024-le-mans-race", "focus_car": "6", "seed": 3, "faults": [{"type": "cooling_leak", "onset_s": 1200, "time_to_failure_s": 2400}]}

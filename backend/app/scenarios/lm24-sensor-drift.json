@@ -1,0 +1,16 @@
+{
+  "id": "lm24-sensor-drift",
+  "name": "False alarm: coolant sensor drift",
+  "description": "Only the coolant temperature sensor drifts; pressure and vibration stay normal. There is no real problem, and a good system should say so.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "6",
+  "seed": 7,
+  "start_at_s": 9900.0,
+  "faults": [
+    {
+      "type": "sensor_drift_coolant",
+      "onset_s": 10800,
+      "time_to_failure_s": 3600
+    }
+  ]
+}

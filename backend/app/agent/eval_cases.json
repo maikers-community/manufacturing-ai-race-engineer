@@ -1,0 +1,22 @@
+[
+  {
+    "id": "live-state",
+    "question": "What is our car's position, race flag, and current weather?",
+    "expected_tools": ["get_race_state"]
+  },
+  {
+    "id": "health",
+    "question": "Assess our car's mechanical health and explain the strongest warning signs.",
+    "expected_tools": ["get_car_health"]
+  },
+  {
+    "id": "combined-call",
+    "question": "Should we pit now? Explain the strategy and technical risks.",
+    "expected_tools": ["get_combined_decision"]
+  },
+  {
+    "id": "history",
+    "question": "What does historical Le Mans timing suggest about pit stops during a safety car?",
+    "expected_tools": ["search_race_history"]
+  }
+]

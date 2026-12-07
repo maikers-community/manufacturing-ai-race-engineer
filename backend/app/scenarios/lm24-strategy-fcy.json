@@ -1,0 +1,10 @@
+{
+  "id": "lm24-strategy-fcy",
+  "name": "Strategy: FCY pit window (#2 Cadillac)",
+  "description": "Strategy demo on the real race, healthy car: the #2 Cadillac V-Series.R is near the end of its stint when the real full course yellows arrive at ~3h25 and ~3h34. A stop under FCY costs ~20 s instead of ~70 s under green.",
+  "dataset_id": "wec-2024-le-mans-race",
+  "focus_car": "2",
+  "seed": 7,
+  "start_at_s": 11700,
+  "faults": []
+}
